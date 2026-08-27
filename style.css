@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+  margin: 50px;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f7f6;
+  color: brown;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+header {
+  margin-bottom: 25px;
+}
+
+h1 {
+  color: #2c3e50;
+  font-size: 2rem;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+textarea {
+  grid-column: 1 / -1;
+  resize: vertical;
+  height: 60px;
+}
+
+button {
+  grid-column: 1 / -1;
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+.job-list {
+  display: grid;
+  gap: 15px;
+}
+
+.job-item {
+  background: white;
+  padding: 15px;
+  border-radius: 6px;
+  border-left: 5px solid #3498db;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.job-info h3 {
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.job-info p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 3px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: white;
+  margin-top: 5px;
+}
+
+.badge.Saved { background-color: #7f8c8d; }
+.badge.Applied { background-color: #3498db; }
+.badge.Interviewing { background-color: #f39c12; }
+.badge.Offer { background-color: #2ecc71; }
+.badge.Rejected { background-color: #e74c3c; }
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.status-select {
+  padding: 5px;
+  font-size: 0.85rem;
+}
+
+.btn-delete {
+  background-color: #e74c3c;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+  width: auto;
+}
+
+.btn-delete:hover {
+  background-color: #c0392b;
+}
